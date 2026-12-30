@@ -1,0 +1,70 @@
+name: Bug report
+description: Something in Klyroo does not work as documented.
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Security problems go through the [security policy](https://github.com/Klyroo/.github/blob/main/SECURITY.md), not here.
+  - type: dropdown
+    id: library
+    attributes:
+      label: Library
+      options:
+        - Klyroo.UI
+        - Klyroo.Query
+        - Klyroo.Table
+        - Klyroo.Form
+        - Klyroo.Dashboard
+        - Klyroo.Charts
+        - Klyroo.Display
+        - Klyroo.Spreadsheet
+        - Klyroo.DB
+        - Klyroo.Agent
+        - Klyroo.Hotkey
+        - Klyroo.Stack, templates or MCP server
+        - Other, or I do not know
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package and version
+      placeholder: Klyroo.Table 0.1.0-preview.4
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Render mode / platform
+      multiple: true
+      options:
+        - Static SSR
+        - Interactive Server
+        - Interactive WebAssembly
+        - Interactive Auto
+        - .NET MAUI Blazor Hybrid
+        - .NET MAUI (native views)
+        - Headless (.Core only)
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: The smallest code or project that shows the problem.
+      render: razor
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: .NET SDK (`dotnet --version`), OS, browser.

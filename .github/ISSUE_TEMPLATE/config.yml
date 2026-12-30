@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/Klyroo/klyroo-stack/discussions
+    about: Ask questions and discuss ideas in GitHub Discussions.
+  - name: Community chat
+    url: https://klyroo.xyz/discord/
+    about: Get quick help and meet the community on Discord.
+  - name: Security vulnerability
+    url: https://github.com/Klyroo/.github/blob/main/SECURITY.md
+    about: Report security problems privately, never in a public issue.
